@@ -65,7 +65,7 @@ class TriangleTestCase(unittest.TestCase):
         with self.assertRaises(ValueError):
             perimeter(-1, 2, 3)
 
-    # Тесты на существование треугольникf
+    # Тесты на существование треугольника
 
     def test_perimeter_inexistent_triangle_raises(self):
         with self.assertRaises(ValueError):

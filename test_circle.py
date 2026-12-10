@@ -14,31 +14,23 @@ class CircleTestCase(unittest.TestCase):
 
     def test_area_unit(self):
         res = area(1)
-        trRes = math.pi
-        self.assertAlmostEqual(res,trRes)
+        self.assertAlmostEqual(res, 3.141592653589793)
 
     def test_area_float(self):
         res = area(2.5)
-        trRes = math.pi * 6,25
-        self.assertAlmostEqual(res,trRes)
+        self.assertAlmostEqual(res, 19.634954084936208)
 
     def test_perimeter_positive(self):
         res = perimeter(3)
-        trRes = math.pi
         self.assertAlmostEqual(res, 18.84955592153876)
 
     def test_perimeter_unit(self):
         res = perimeter(1)
-        trRes = math.pi * 2
-        self.assertAlmostEqual(res,trRes)
+        self.assertAlmostEqual(res, 6.283185307179586)
 
     def test_perimeter_float(self):
         res = perimeter(2.5)
-        trRes = math.pi * 5
-        self.assertAlmostEqual(res,trRes)
-
-    # Тесты на коммутативность
-    # Неприменимо: функция принимает один аргумент (радиус).
+        self.assertAlmostEqual(res, 15.707963267948966)
 
     # Тесты на недопустимые значения
 
